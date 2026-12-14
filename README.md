@@ -1,26 +1,19 @@
-# Reel: Cara Manusia Bikin Jembatan — Semua Tentang Dunia
+# Reel "Proses Menyempurnakan Jembatan" — Semua Tentang Dunia
 
-Reel edukasi 56 detik (1080x1920, 24 fps) produksi sendiri dengan pipeline motion-format
-(canvas 2D di Chromium headless + GSAP + ffmpeg). Versi autentik, BUKAN salinan video
-referensi: struktur cerita diganti jadi "5 musuh jembatan", gaya flat-2D orisinal,
-VO + musik + SFX buatan sendiri, lengkap dengan beat brand (FOLLOW & komentar).
+Reel edukasi vertikal (1080x1920, 24 fps, 59.6 dtk, <10 MB) gaya **low-poly 3D**:
+satu papan kayu diperbaiki tahap demi tahap sampai jadi jembatan modern.
 
-## Isi repo
-| Berkas | Isi |
-|---|---|
-| `short-bikin-jembatan.mp4` | Video final (<5 MB, loudness -13.7 LUFS) |
-| `poster.jpg` | Cover thumbnail |
-| `contact-sheet.jpg` | 12 tile ringkasan animasi |
-| `naskah.md` | Naskah VO + timing + peta visual |
-| `caption.md` | Caption IG/TikTok siap tempel |
-| `catatan-produksi.md` | Spesifikasi, pipeline, keputusan produksi |
-| `reel-semutdunia.zip` | Skill "reel-semutdunia" untuk dipasang di Today |
-| `scene.html` | Source scene (template yang bisa dimodifikasi) |
+## File
+- `short-bikin-jembatan.mp4` — video final.
+- `poster-bikin-jembatan.jpg` — poster/cover.
+- `contact-sheet.jpg` — ringkasan 12 frame.
+- `naskah.md` — naskah VO lengkap.
+- `caption.md` — caption siap posting.
+- `catatan-produksi.md` — spesifikasi, sumber klaim, catatan jujur.
+- `scene.html` — scene three.js (sumber render).
+- `reel-semutdunia.zip` — **skill generik** untuk topik apa pun (SKILL.md topik-agnostik,
+  referensi gaya-brand, template scene kosong, contoh jembatan/mesin-jahit/baterai).
 
-## Cara pakai skill
-1. Unduh `reel-semutdunia.zip`, ekstrak ke folder skill Today:
-   `~/.today/skills/community/reel-semutdunia/`
-2. Butuh: Chromium headless, ffmpeg, Python 3 + numpy, edge-tts (opsional ElevenLabs).
-3. Alur: tulis naskah 10 baris → `edge-tts` per baris → taruh di `assets/audio/` →
-   edit `scene.html` (durasi, teks VO, seksi visual) → `mf.py rakit` →
-   `mf.py kata` → `mf.py render --fps 24 --crf 23` → remux loudnorm -13 LUFS.
+## Beat brand
+Hook VO 0.3-6 dtk → tahapan perbaikan → FOLLOW card 24.8-29.3 dtk → chip "KAYAK SURAMADU" →
+kartu akhir + CTA komentar sejak 52.7 dtk. Watermark tengah putih semi-transparan.
