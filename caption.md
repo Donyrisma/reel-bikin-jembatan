@@ -1,9 +1,7 @@
-Pernah mikir gimana susahnya bikin jembatan? 🌉
+Dari satu papan kayu jadi jembatan modern 🌉
 
-Ternyata manusia harus ngalahin 5 musuh dulu: jarak, sungai lebar, tanah lembek, selat, terus cuaca. Satu aja lolos, jembatan bisa melendut, amblas, atau nabrak kapal.
+Papan kayu → gelagar I → pilar beton → tiang pancang → dek gantung ala Suramadu → celah muai → rangka pengaku + pagar. Semua tahap perbaikannya ada di video ini.
 
-Di video ini aku bedah satu-satu gimana tiap musuh dijawab — dari papan sederhana sampai jembatan kabel kayak Suramadu.
+Mau aku perbaiki jembatan apa lagi? Tulis di komentar! 👇
 
-Musuh mana yang paling bikin kalian kaget? Tulis di komentar 👇 (usul jembatan berikutnya juga boleh!)
-
-#edukasi #jembatan #tekniksipil #suramadu #faktaunik #sembartiktok #fyp #belajarbareng
+#edukasi #jembatan #teknik #semuatentangdunia #fyp
