@@ -1,18 +1,16 @@
-# Naskah — "Cara Manusia Bikin Jembatan" (Semua Tentang Dunia)
+# Naskah — "Proses Menyempurnakan Jembatan" (Semua Tentang Dunia)
 
-Format: 1080x1920 · 24 fps · 56 s · VO `id-ID-ArdiNeural` (+15%) · subtitle karaoke per kata.
+Alur: satu papan kayu sederhana diperbaiki tahap demi tahap sampai jadi jembatan modern lengkap.
 
-| # | Detik | VO | Visual |
-|---|-------|----|--------|
-| 1 | 0.3 | Jembatan kelihatannya gampang. Padahal, manusia harus ngalahin lima musuh sebelum satu jembatan berdiri. | Judul + mobil melintasi jurang, papan mulai melandut |
-| 2 | 6.55 | Musuh pertama: jarak. Papan dibalik jurang, tapi begitu dilewati, langsung melendut. | Papan melengkung, label "melandut", panah merah |
-| 3 | 12.65 | Jawabannya: papan ditebelin di atas dan bawahnya, jadi gelagar. | Papan berdiri di dua balok, flens kuning = gelagar |
-| 4 | 16.85 | Musuh kedua: sungai lebar. Bentang tetap melendut, jadi tancapkan pilar beton di tengah. | Sungai, bentang melendut, pilar jatuh menembus air |
-| 5 | 22.60 | Musuh ketiga: tanah lembek. Makanya ditanam tiang pancang sampai nempel tanah keras. | Penampang lumpur, tiang pancang ungu turun ke tanah keras |
-| 6 | 28.00 | Biar nggak ketinggalan video begini, tekan FOLLOW dulu, bentar doang. | Kartu FOLLOW → FOLLOWING (28-32 s) |
-| 7 | 32.30 | Musuh keempat: selat. Pilar bisa nabrak kapal, jadi jalannya digantung di kabel, kayak Suramadu. | Menara + kabel miring, kapal lewat, chip "KAYAK SURAMADU" |
-| 8 | 38.75 | Musuh terakhir: cuaca. Panas bikin baja memuai, makanya ada celah muai di sambungan jalan. | Matahari, dek melar, celah muai di sambungan |
-| 9 | 44.75 | Angin yang bisa memuntir dek, dijawab rangka pengaku di bawahnya. | Panah angin, rangka X (truss) di bawah dek |
-| 10 | 48.40 | Lima musuh kalah, jembatan berdiri. Mau aku bedahin jembatan apa lagi? Tulis di komentar! | Matahari terbit, kapal + burung, kartu akhir + gelembung komentar |
-
-Catatan: tidak ada angka/statistik di VO — semua klaim bersifat kualitatif; Suramadu disebut sebagai contoh nyata jembatan kabel-stayed di Indonesia.
+| # | Adegan | Kalimat VO |
+|---|--------|-----------|
+| 1 | Papan kayu di atas parit, mobil lewat, papan melendut | Ini jembatan paling sederhana: satu papan kayu melintasi parit. Tapi begitu dilewati mobil, papannya langsung melendut. |
+| 2 | Papan diberi flens atas-bawah = gelagar huruf I | Perbaikan pertama: papan ditebelin di atas dan bawahnya, jadi gelagar huruf I, jauh lebih kokoh. |
+| 3 | Sungai lebar, pilar beton di tengah | Sekarang bentangnya makin lebar. Gelagar tunggal tak sanggup, jadi kita bangun pilar beton di tengah sungai. |
+| 4 | Tanah lunak, tiang pancang sampai tanah keras | Tapi tanah sungai itu lunak, pilar bisa amblas. Jawabannya tiang pancang, ditancap sampai tanah keras. |
+| 5 | Kartu FOLLOW | Biar nggak ketinggalan proses perbaikannya, tekan FOLLOW dulu, bentar doang. |
+| 6 | Menara + kabel, kapal lewat, contoh Suramadu | Bentang makin lebar, pilar menghalangi kapal. Maka dek kita gantung di kabel dari menara, kayak Suramadu. |
+| 7 | Kabel belakang menyeimbangkan menara | Menara tertarik ke tengah oleh beban? Diimbangi kabel belakang, biar tetap berdiri tegak. |
+| 8 | Matahari, celah muai di sambungan jalan | Panas siang bikin baja memuai, jadi sambungan jalan dikasih celah muai yang fleksibel. |
+| 9 | Rangka pengaku, pagar, marka — siap pakai | Terakhir, angin bisa memuntir dek. Ditambah rangka pengaku, pagar pengaman, dan marka, jembatan siap dipakai. |
+| 10 | Vista jembatan final + CTA komentar | Dari satu papan kayu jadi jembatan modern yang utuh. Mau aku perbaiki jembatan apa lagi? Tulis di komentar! |
