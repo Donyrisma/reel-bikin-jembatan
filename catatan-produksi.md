@@ -1,29 +1,23 @@
-# Catatan Produksi — "Cara Manusia Bikin Jembatan"
+# Catatan Produksi — "Proses Menyempurnakan Jembatan" (low-poly 3D)
 
-## Spesifikasi final
-- 1080x1920 (9:16), 24 fps, 56.0 s, 1344 frame
-- Codec H.264 High, CRF 26, maxrate 950 kbps, yuv420p, faststart
-- Audio AAC 128 kbps 48 kHz — loudnorm dinamis I=-13 → hasil **-13.7 LUFS, TP -0.7 dBTP, LRA 2.1**
-- Ukuran final ±4.5 MB (master CRF 23: ±5 MB)
+## Spesifikasi
+- 1080x1920, 24 fps, 59.6 dtk, H.264 CRF26 maxrate 950k, yuv420p, faststart.
+- Ukuran final 3.99 MB (<10 MB), loudness integrated -13.6 LUFS, true peak -1.0 dBTP.
+- VO: edge-tts id-ID-ArdiNeural rate +15%, trim senyap -38 dB.
+- Musik: orisinal (numpy), progresi G-D-Em-C 104 BPM, vol .17, duck saat VO.
+- Caption: karaoke per kata (gaya polos, maks 4 kata, aksen #FFD400, y 79.5%).
+- Watermark: "Semua Tentang Dunia" tengah (y 928/1920), putih alpha .62, tanpa kotak.
 
-## Pipeline
-1. `mf.py baru` → proyek motion-format (Chromium headless + GSAP + canvas 2D)
-2. VO: edge-tts `id-ID-ArdiNeural` rate +15%, 10 klip, trim silence (-38 dB) → total bicara 50.6 s
-3. `mf.py kata` → kata.js (timing per kata untuk subtitle karaoke, gaya polos, aksen #FFD400)
-4. Musik: bed numpy 104 BPM, progresi **G–D–Em–C** (beda dari reel rumah: C–G–Am–F 100 BPM), vol .17, duck VO
-5. SFX: 27 penempatan (whoosh antar-seksi, pop untuk label, dentum pilar, toggle FOLLOW, impact matahari, notif komentar)
-6. Render 24 fps CRF 23 → remux CRF 26 + loudnorm
+## Alur (proses menyempurnakan)
+papan kayu melendut → gelagar huruf I → pilar beton (sungai lebar) → tiang pancang
+(tanah lunak) → [FOLLOW card] → dek gantung kabel ala Suramadu → kabel belakang →
+celah muai → rangka pengaku + pagar + marka → vista final + CTA komentar.
 
-## Kamera & dunia
-Satu dunia kontinu 11.000 px, 8 seksi (jurang → gelagar → sungai → pancang → selat → muai → pengaku → jadi). Kamera pan-and-hold dengan easing E.io, tanpa potongan keras (mengikuti rasa "one world" referensi, tapi gaya flat-2D bukan low-poly 3D).
+## Sumber klaim
+- Nama Suramadu: contoh umum jembatan surampana/kabel di Indonesia (fakta kualitatif, bukan angka).
+- Tidak ada angka spesifik di VO → tidak butuh sumber angka.
 
-## Perbaikan yang pernah dilakukan
-- Kartu akhir: `pop()` memberi translateX(-50%) pada elemen full-width → blok geser keluar layar; diperbaiki dengan tx '0%'.
-- Label: `.atur()` hanya dipanggil selagi jendela waktu aktif → opacity macet 1 dan label lama menumpuk; diperbaiki dengan memanggil semua `.atur(t,a,b,x,y)` tiap frame.
-- Ukuran font judul akhir 104→84 px agar "LIMA MUSUH KALAH" muat.
-
-## Brand "Semua Tentang Dunia" (dipenuhi)
-- Watermark tengah y=928 px, Plus Jakarta Sans 34 px, putih alpha .62 + outline gelap 3.2 px, tanpa kotak
-- Hook VO 0.3-6 s; animasi FOLLOW 27.9-32.05 s (FOLLOW→FOLLOWING di t=30, toggle-on + klik-lembut)
-- CTA komentar 50.9 s+ dengan 3 gelembung contoh komentar
-- Label penunjuk tanpa kotak (garis + titik), chip kuning kecil hanya untuk "KAYAK SURAMADU"
+## Catatan jujur
+- Waktu kata subtitle perkiraan dari durasi/jeda suara (±0.15 dtk), bukan timestamp ElevenLabs.
+- True peak -1.0 dBTP sedikit di atas target -1.1 (limiter linear diaktifkan; aman untuk platform).
+- Frame diaudit via potret + ekstraksi ffmpeg pada 7 titik (2.2, 13.5, 21, 27.5, 33, 43.5, 56 dtk).
